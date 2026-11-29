@@ -1,106 +1,104 @@
 #!/bin/bash
+# server.markhome.giai.giaiycf - Guided Intelligence Architecture Implementation v1.1 Yorkton Code Fractal 2.13.42 - YCF
+#
+#	Copyright (c) 2016-2027 Mark Stephen Sobkow (mark.sobkow@gmail.com)
+#
+#	The core foundation library is Licensed under the GNU Library General Public License, Version 3.0 or later with classpath exception, or under a Commercial
+#	License purchased from Mark Stephen Sobkow by contacting him at mark.sobkow@gmail.com and negotiating terms to cover your legal requirements for your product
+#	and tool development plans, arrange payment using Canadian legal currency transfer facilities, and receive your customized Commercial License granting permission
+#	to extend and enhance the GNU GPL 3.0 or later licensed code base that comprises giai-core.
+#
+#	In the event that you purchase a Commercial Development License, your License will be terminated if your organization distributes the application source
+#	code externally, allows external users to access the resulting applications, or the organization is rebranded, merged, or restructured, or if you violate
+#	International or Canadian Legal Restrictions on Software Development and Deployment.
+#
+#	In the event that you purchase a Commercial Distribution License, your License will be terminated if your oganization is rebranded, merged, or restructured.
+#
+#	In the event that you purchase a Transferrable Commercial License, your License is only terminated if your organization develops or produces illegal software
+#	tools and technologies according to International Treaty Law, or Laws of the Country of Canada, in accordance with the legal restrictions on Canadian Application
+#	Source Code Development, Deployment, and Distribution.
+#
+#	Any one of these Licenses comprises your organization's "License". You may not use these files nor derive variations of them except in compliance with the
+#	License or Commercial License applicable to the source code files in question.
+#
+#	Samples of the Commercial License permission grants are available at the following URL.  You should also have received samples of the commercial licenses with
+#	this module of application code or configuration and driver data.
+#
+#		https://msobkow.github.io/mark-stephen-sobkows-licenses/
+#		file:sample-giai-v1_1-ethical-development-license.txt
+#		file:sample-giai-v1_1-ethical-deployment-license.txt
+#		file:sample-giai-v1_1-ethical-distribution-license.txt
+#		file:sample-giai-v1_1-transferrable-ethical-license.txt
+#
+#	but do not actually grant any permissions to your organization as they have not yet been negotiated for, paid for, or delivered to your organization; they are
+#	only examples of what permissions the Commercial Licenses grant.
+#
+#	You may obtain a copy of the Library General Public License at:
+#
+#		http://gnu.org/
+#
+#	Unless required by applicable law or agreed to in writing, software distributed under the Licenses is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND,
+#	either express or implied, unless required by International Law and Treaty Agreements with Canada as a Signatory as interpreted by the International Criminal Court, the Canadian
+#	Constition, the Canadian Charter of Rights, or Canadian Federal Law as interpreted by our Supreme Court of Canada.  See the Licenses for the specific language governing permissions
+#	and limitations under the Licenses.
+#
+#	If you wish to modify and use this code without publishing your changes, or integrate it with proprietary code, please contact Mark Stephen Sobkow
+#	for a commercial license at mark.sobkow@gmail.com.
+#
+#	SPDX-License-Identifier: LGPL-3.0-or-later
+#	SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-ethical-development-license
+#	SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-ethical-deployment-license
+#	SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-ethical-distribution-license
+#	SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-transferrable-ethical-license
+#
 export SAVE_MY_DIR=`pwd`
-export WEBDATA_PACKAGE_NAME=ycf
-export BUILD_STAMP="alpha13-ebf-202610172100"
-export WEBDATA_PACKAGE_VERSION="${BUILD_STAMP}"
+export BUILD_STAMP="1.1.42-alpha20-202611290000"
+export blddate="202611280000"
 
-export MODULE_DIR_TREE="ycf server.markhome.ycf.v3_1.secure server.markhome.ycf.v3_1.intnet server.markhome.ycf.v3_1.bammodel ycf/bin-v3_1 server.markhome.ycf.v3_1.secure/bin-v3_1 server.markhome.ycf.v3_1.intnet/bin-v3_1 server.markhome.ycf.v3_1.bammodel/bin-v3_1 ycf/src server.markhome.ycf.v3_1.secure/src server.markhome.ycf.v3_1.intnet/src server.markhome.ycf.v3_1.bammodel/src ycf/pom.xml server.markhome.ycf.v3_1.secure/pom.xml server.markhome.ycf.v3_1.intnet/pom.xml server.markhome.ycf.v3_1.bammodel/pom.xml ycf/README.* server.markhome.ycf.v3_1.secure/README.* server.markhome.ycf.v3_1.intnet/README.* server.markhome.ycf.v3_1.bammodel/README.* ycf/LICENS* server.markhome.ycf.v3_1.secure/LICENS* server.markhome.ycf.v3_1.intnet/LICENS* server.markhome.ycf.v3_1.bammodel/LICENS* ycf/Apache* server.markhome.ycf.v3_1.secure/Apache* server.markhome.ycf.v3_1.intnet/Apache* server.markhome.ycf.v3_1.bammodel/Apache* ycf/Gpl* server.markhome.ycf.v3_1.secure/Gpl* server.markhome.ycf.v3_1.intnet/Gpl* server.markhome.ycf.v3_1.bammodel/Gpl* ycf/APACHE* server.markhome.ycf.v3_1.secure/APACHE* server.markhome.ycf.v3_1.intnet/APACHE* server.markhome.ycf.v3_1.bammodel/APACHE* ycf/GPL* server.markhome.ycf.v3_1.secure/GPL* server.markhome.ycf.v3_1.intnet/GPL* server.markhome.ycf.v3_1.bammodel/GPL* ycf/gpl* server.markhome.ycf.v3_1.secure/gpl* server.markhome.ycf.v3_1.intnet/gpl* server.markhome.ycf.v3_1.bammodel/gpl* ycf/apache* server.markhome.ycf.v3_1.secure/apache* server.markhome.ycf.v3_1.intnet/apache* server.markhome.ycf.v3_1.bammodel/apache*"
-
-export USER_OPT_DIR=/opt/${USER}
-if [ ! -d ${USER_OPT_DIR} ]
+if [ "$1" == "reset" ]
 then
-	sudo mkdir ${USER_OPT_DIR}
-	sudo chown ${USER}:${USER} ${USER_OPT_DIR}
-	sudo chmod 755 ${USER_OPT_DIR}
+    unset dtm
+    unset dt_tens
+    unset dt_ones
+    unset blddate
+    unset logroot
 fi
-
-export USER_HTML_DIR=${USER_OPT_DIR}/html
-if [ ! -d ${USER_HTML_DIR} ]
+if [ "$blddate" == "" ]
 then
-	mkdir ${USER_HTML_DIR}
+    export dtm=`date +%M`
+    export dt_tens=${dtm:0:1}
+    export dt_ones=${dtm:1:1}
+    export dtintro=`date +%Y%m%d%H`
+    if [ "$dt_ones" == "0" ]
+    then
+        export blddate="${dtintro}${dt_tens}0"
+    elif [ "$dt_ones" == "1" ]
+    then
+        export blddate="${dtintro}${dt_tens}0"
+    elif [ "$dt_ones" == "2" ]
+    then
+        export blddate="${dtintro}${dt_tens}0"
+    elif [ "$dt_ones" == "3" ]
+    then
+        export blddate="${dtintro}${dt_tens}0"
+    elif [ "$dt_ones" == "4" ]
+    then
+        export blddate=${dtintro}${dt_tens}0
+    else
+        export blddate=${dtintro}${dt_tens}5
+    fi
 fi
-
-export USER_PUBLIC_HTML_DIR=${USER_HTML_DIR}/public
-if [ ! -d ${USER_PUBLIC_HTML_DIR} ]
-then
-	mkdir ${USER_PUBLIC_HTML_DIR}
-fi
-
-export USER_YCF_PUBLIC_HTML_DIR=${USER_PUBLIC_HTML_DIR}/ycf
-if [ ! -d ${USER_YCF_PUBLIC_HTML_DIR} ]
-then
-	mkdir ${USER_YCF_PUBLIC_HTML_DIR}
-fi
-
-export WEBDATA_COPY_TO_DEV_DIR=${USER_YCF_PUBLIC_HTML_DIR}
-export WEBDATA_COPY_TO_PROD_DIR=/opt/ycf/v3_1/java/msobkow.github.io/ycf/
-
-#export WEBDATA_COPY_DEV_TO_PROD_COMMAND="for afile in `find ${USER_YCF_PUBLIC_HTML_DIR} -type f` do cp -v ${afile} ${WEBDATA_COPY_TO_PROD_DIR}/${afile}; ex ${WEBDATA_COPY_TO_PROD_DIR}/${afile} < echo \"1,\$s,http://ycf.markhome.server/,https://msobkow.github.io/,g;w;q;;\"; done;"
-#export WEBDATA_COPY_TO_HOST=ycf.markhome.server
-#export WEBDATA_COPY_TO_WIPE_COMMAND=rm -Rf ${WEBDATA_COPY_TO_DIR}/*
-#export WEBDATA_EXEC_COMMAND=bash -c 
-#export WEBDATA_EXEC_PROD_COMMAND=ssh ${USER}@${WEBDATA_COPY_TO_HOST} -c 
-
-# Fixed: Converted single quotes to double quotes, escaped internal quotes, and ensured runtime evaluation
-export CURRENT_DATE_TIME=$(date '+%Y-%m-%d %H:%M')
-#export WEBDATA_COPIED_GIT_ADD=pushd $WEBDATA_COPY_TO_DIR; git add .; popd
-#export WEBDATA_COPIED_GIT_COMMIT="pushd $WEBDATA_COPY_TO_DIR; git commit -m \"${CURRENT_DATE_TIME} CST Update website with ${WEBDATA_PACKAGE_NAME}-${WEBDATA_PACKAGE_VERSION} documentation and resources\"; popd"
-#export WEBDATA_COPIED_GIT_PUSH="pushd $WEBDATA_COPY_TO_DIR; git push; popd"
-#export WEBDATA_COPIED_GIT_REMOVE_TAG="pushd $WEBDATA_COPY_TO_DIR; git tag -d ${WEBDATA_PACKAGE_VERSION}; git tag -d current; git commit -m \"${CURRENT_DATE_TIME} CST Remove old tag ${WEBDATA_PACKAGE_VERSION}\"; git push --tags; popd"
-#export WEBDATA_COPIED_GIT_SET_TAG="pushd $WEBDATA_COPY_TO_DIR; git tag ${WEBDATA_PACKAGE_VERSION}; git tag current; git commit -m \"${CURRENT_DATE_TIME} CST Reset tags ${WEBDATA_PACKAGE_VERSION} and current\"; git push --tags; popd"
 
 # Determine run state
-if [ "$BUILD_STAMP" == "" ]; then
+if [ "$BUILD_STAMP" == "" ]
+then
 	export DO_RESET=Y
-elif [ "$1" == "reset" ]; then
+elif [ "$1" == "reset" ]
+then
 	export DO_RESET=Y
-else
-	export DO_RESET=N
 fi
-
-# Fixed: Consolidated redundant directory configuration logic into a single block
 if [ "$DO_RESET" == "Y" ]
 then
-	#export BUILD_STAMP=`date '+%Y-%m-%d-%Hh%M'`
-	export BUILD_STAMP="alpha13-ebf-202610172100"
-
-	export TMPDIR=/opt/${USER}
-	if [ ! -d $TMPDIR ]; then
-		sudo mkdir $TMPDIR
-		sudo chown $USER:$USER $TMPDIR
-		sudo chmod 755 $TMPDIR
-	fi
-
-	# Fixed: Added LC_ALL=C for cross-platform OS compatibility (Linux/macOS)
-	RANDOM_STR=$(LC_ALL=C tr -dc A-Za-z0-9 </dev/urandom | head -c 16)
-
-	export TMP_DIR=${TMPDIR}/${RANDOM_STR}
-	if [ ! -d $TMP_DIR ]; then
-		mkdir $TMP_DIR
-	fi
+	export BUILD_STAMP=$blddate
 fi
-
-#echo MODULE_DIR_TREE=${MODULE_DIR_TREE}
-#echo WEBDATA_DEV_MAKE_DIRS_COMMAND=${WEBDATA_DEV_MAKE_DIRS_COMMAND}
-#echo WEBDATA_PROD_MAKE_DIRS_COMMAND=${WEBDATA_PROD_MAKE_DIRS_COMMAND}
-cd ${USER_YCF_PUBLIC_HTML_DIR}
-	for adir in ${MODULE_DIR_TREE}
-	do
-		#echo Preparing user development module directory ${USER_YCF_PUBLIC_HTML_DIR}/${adir}
-		if [ ! -d ${USER_YCF_PUBLIC_HTML_DIR}/${adir} ]
-		then
-			mkdir ${USER_YCF_PUBLIC_HTML_DIR}/${adir}
-		fi
-	done
-cd $SAVE_MY_DIR
-
-cd ${WEBDATA_COPY_TO_PROD_DIR}
-	for adir in ${MODULE_DIR_TREE}
-	do
-		#echo Preparing production module directory ${WEBDATA_COPY_TO_PROD_DIR}/${adir}
-		if [ ! -d ${WEBDATA_COPY_TO_PROD_DIR}/${adir} ]
-		then
-			mkdir ${WEBDATA_COPY_TO_PROD_DIR}/${adir}
-		fi
-	done
 cd $SAVE_MY_DIR

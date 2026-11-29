@@ -6,5 +6,5 @@ if [ ! -d /opt/giai ]; then
 fi
 export INSTDIR=`pwd`
 cd /opt/giai
-export RELEASE_VERSION="2.13.42-alpha19-202611210000"
-export SNAPSHOT_VERSION="2.13.42-alpha19-202611210000"
+export RELEASE_VERSION="2.13.42-alpha20-202611290000"
+export SNAPSHOT_VERSION="2.13.42-alpha20-202611290000"
