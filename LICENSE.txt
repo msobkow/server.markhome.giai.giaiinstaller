@@ -19,6 +19,17 @@ to that of the alpha20 source tag for the https//github.com/msobkow/server.markh
 
 
 
+OTHER SOURCE PROJECTS OF NOTE
+
+There are several sub-projects to GiAI 1.1.42:
+
+	https://github.com/msobkow/server.markhome.giai.giaiycf - The project that creates the Yorkton Code Fractal 2.13.42 executable bundled with this installer.
+	https://github.com/msobkow/server.markhome.giai.giaikb - The knowledge base that defines the fractal code produced by YCF 2.13.42.
+	https://github.com/msobkow/server.markhome.giai.giaimodel - The schema Business Application Models that define the schemas of GiAI 1.1.
+	https://github.com/msobkow/server.markhome.giai - The main GiAI 1.1.42 project source, including the top-level giai-core sub-project module.
+
+
+
 LICENSE INFORMATION
 
 The GiAI 1.1.42 installer, enclosed Yorkton Code Fractal 2.13.42 executable, enclosed models, and enclosed knowledge base are Licensed under the GNU General Public License,
