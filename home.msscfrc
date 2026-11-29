@@ -1,0 +1,5 @@
+#Yorkton Code Fractal Preferences for ${USER}
+#Sun 29 NOV 2026 00:00 CST
+msscf.cartridgedir=/opt/giai/share/server.markhome.giai.giaikb/src/main/resources
+msscf.modeldir=/opt/giai/share/server.markhome.giai.giaimodel/src/main/resources/model-2.13
+msscf.rootgendir=/home/${USER}/ycf-output
