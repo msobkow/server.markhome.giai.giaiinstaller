@@ -4,11 +4,17 @@ if [ ! -d /opt/giai ]; then
 	sudo chown $USER:$USER /opt/giai
 	sudo chmod 755 /opt/giai
 fi
+if [ ! -d /opt/giai/share ]; then
+	sudo mkdir /opt/giai/share
+	sudo chown $USER:$USER /opt/giai/share
+	sudo chmod 755 /opt/giai/share
+fi
 export INSTDIR=`pwd`
 . $INSTDIR/initenv.sh
-#	Install the new models
-tar xfz $INSTDIR/org.msscf.msscf.v2_13.cfmodel-${SNAPSHOT_VERSION}.tgz
-if [ -L /opt/giai/org.msscf.msscf.v2_13.cfmodel ]; then
-	rm /opt/giai/org.msscf.msscf.v2_13.cfmodel
+cd /opt/giai/share
+# Install the new models
+tar xfvz $INSTDIR/server.markhome.giai.giaimodel-${SNAPSHOT_VERSION}.tar.gz
+if [ -L /opt/giai/share/server.markhome.giai.giaimodel ]; then
+	rm /opt/giai/share/server.markhome.giai.giaimodel
 fi
-ln -s ./org.msscf.msscf.v2_13.cfmodel-${SNAPSHOT_VERSION} ./org.msscf.msscf.v2_13.cfmodel
+ln -s /opt/giai/share/server.markhome.giai.giaimodel-${SNAPSHOT_VERSION} /opt/giai/share/server.markhome.giai.giaimodel
