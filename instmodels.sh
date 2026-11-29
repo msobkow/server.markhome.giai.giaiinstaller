@@ -13,8 +13,8 @@ export INSTDIR=`pwd`
 . $INSTDIR/initenv.sh
 cd /opt/giai/share
 # Install the new models
-tar xfvz $INSTDIR/server.markhome.giai.giaimodel-${SNAPSHOT_VERSION}.tar.gz
+tar xfvz $INSTDIR/server.markhome.giai.giaimodel-1.1.${SNAPSHOT_VERSION}.tar.gz
 if [ -L /opt/giai/share/server.markhome.giai.giaimodel ]; then
 	rm /opt/giai/share/server.markhome.giai.giaimodel
 fi
-ln -s /opt/giai/share/server.markhome.giai.giaimodel-${SNAPSHOT_VERSION} /opt/giai/share/server.markhome.giai.giaimodel
+ln -s /opt/giai/share/server.markhome.giai.giaimodel-1.1.${SNAPSHOT_VERSION} /opt/giai/share/server.markhome.giai.giaimodel

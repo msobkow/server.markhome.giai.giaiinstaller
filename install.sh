@@ -14,20 +14,20 @@ export INSTDIR=`pwd`
 . $INSTDIR/instmodels.sh
 . $INSTDIR/instkbase.sh
 # Install the bin directory
-if [ -d /opt/giai/share/${RELEASE_VERSION} ]; then
+if [ -d /opt/giai/share/1.1.${RELEASE_VERSION} ]; then
 	echo "Removing old installation at /opt/giai/share/${RELEASE_VERSION} ..."
-	rm -Rf /opt/giai/share/${RELEASE_VERSION}
+	rm -Rf /opt/giai/share/1.1.${RELEASE_VERSION}
 fi
-mkdir /opt/giai/share/${RELEASE_VERSION}
-cp -R $INSTDIR/bin-v2_13 /opt/giai/share/${RELEASE_VERSION}/
-cp -R $INSTDIR/website-v2_13 /opt/giai/share/${RELEASE_VERSION}/
+mkdir /opt/giai/share/1.1.${RELEASE_VERSION}
+cp -R $INSTDIR/bin-v2_13 /opt/giai/share/1.1.${RELEASE_VERSION}/
+cp -R $INSTDIR/website-v2_13 /opt/giai/share/1.1.${RELEASE_VERSION}/
 if [ -L /opt/giai/share/server.markhome.giai ]; then
 	rm /opt/giai/share/server.markhome.giai
 fi
-ln -s /opt/giai/share/${RELEASE_VERSION} /opt/giai/share/server.markhome.giai
+ln -s /opt/giai/share/1.1.${RELEASE_VERSION} /opt/giai/share/server.markhome.giai
 if [ ! -f $HOME/.msscfrc ]; then
 	cp $INSTDIR/home.msscfrc $HOME/.msscfrc
-	echo "1,\$s:rootgendir=.*\$:rootgendir=/home/\$USER/msscf-output:" >ex.cmd
+	echo "1,\$s:rootgendir=.*\$:rootgendir=/home/\$USER/giai-ycf-output:" >ex.cmd
 	echo ":w" >>ex.cmd
 	echo ":q" >>ex.cmd
 	ex $HOME/.msscfrc <ex.cmd

@@ -1,12 +1,13 @@
 #!/bin/bash
-# server.markhome.giai.giaiycf - Guided Intelligence Architecture Implementation v1.1 Yorkton Code Fractal 2.13.42 - YCF
+# server.markhome.giai/share/bin-v2_13 - Guided Intelligence Architecture Implementation v1.1 bin-v2_13 scripts
 #
 #	Copyright (c) 2016-2027 Mark Stephen Sobkow (mark.sobkow@gmail.com)
 #
-#	The core foundation library is Licensed under the GNU Library General Public License, Version 3.0 or later with classpath exception, or under a Commercial
-#	License purchased from Mark Stephen Sobkow by contacting him at mark.sobkow@gmail.com and negotiating terms to cover your legal requirements for your product
-#	and tool development plans, arrange payment using Canadian legal currency transfer facilities, and receive your customized Commercial License granting permission
-#	to extend and enhance the GNU GPL 3.0 or later licensed code base that comprises giai-core.
+#	The InterNet Business Model schema definition is Licensed under the Apache Verison 2.0 or later License, or under a Commercial License purchased from Mark Stephen Sobkow
+#	by contacting him at mark.sobkow@gmail.com and negotiating terms to cover your legal requirements for your product if you have some unusual legal requirements that mean
+#	an Apache 2.0 license is insufficient for your needs. Normally, the combination of the LGPL 3.0 or later giai-core source code base and the Apache 2.0 licenses
+#	on the Secure and InterNet Business Model schema definitions is sufficient for a user to craft whatever applicaitions they can imagine, persistence-wise, and license
+#	them however they see fit.
 #
 #	In the event that you purchase a Commercial Development License, your License will be terminated if your organization distributes the application source
 #	code externally, allows external users to access the resulting applications, or the organization is rebranded, merged, or restructured, or if you violate
@@ -45,7 +46,7 @@
 #	If you wish to modify and use this code without publishing your changes, or integrate it with proprietary code, please contact Mark Stephen Sobkow
 #	for a commercial license at mark.sobkow@gmail.com.
 #
-#	SPDX-License-Identifier: LGPL-3.0-or-later
+#	SPDX-License-Identifier: Apache-2.0-or-later
 #	SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-ethical-development-license
 #	SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-ethical-deployment-license
 #	SPDX-License-Identifier: LicenseRef-sample-giai-v1_1-ethical-distribution-license
@@ -54,12 +55,13 @@
 rawBuildString="$1"
 toolsetNames=$2 $3 $4 $5 $6 $7 $8 $9
 export SaveDir=`pwd`
-. $GIAI_HOME/server.markhome.giai.giaiycf/bin-v2_13/initbuild
+. $GIAI_HOME/share/bin-v2_13/initbuild
 if [ "${rawBuildString}" != "" ]; then
-	buildString="${rawBuildString}-${BUILD_STAMP}"
+	buildString="${rawBuildString}"
 else
 	buildString="${BUILD_STAMP}"
 fi
-cd $GIAI_HOME/server.markhome.giai.giaiycf/bin-v2_13
+cd $GIAI_HOME/share/bin-v2_13
+#cd $GIAI_HOME/server.markhome.giai.giaiycf/bin-v2_13
 ./CFManufactureCode213Java.bash ${buildString} server-markhome-giai-InterNet-1-1-InterNet server-markhome-giai-3-1-giai-layered+giai ${toolsetNames}
 cd $SaveDir

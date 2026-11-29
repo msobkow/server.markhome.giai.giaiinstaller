@@ -1,5 +1,5 @@
 #!/bin/bash
-# server.markhome.giai.giaiycf - Guided Intelligence Architecture Implementation v1.1 Yorkton Code Fractal 2.13.42 - YCF
+# server.markhome.giai/share/bin-v2_13 - Guided Intelligence Architecture Implementation v1.1 bin-v2_13 scripts
 #
 #	Copyright (c) 2016-2027 Mark Stephen Sobkow (mark.sobkow@gmail.com)
 #
@@ -53,8 +53,14 @@
 #
 export args=$*
 export restore=`pwd`
-. $GIAI_HOME/server.markhome.giai.giaiycf/bin-v2_13/initbuild
-cd $GIAI_HOME/server.markhome.giai.giaiycf/bin-v2_13
+. $GIAI_HOME/share/bin-v2_13/initbuild
+if [ "${rawBuildString}" != "" ]; then
+	buildString="${rawBuildString}"
+else
+	buildString="${BUILD_STAMP}"
+fi
+cd $GIAI_HOME/share/bin-v2_13
+#cd $GIAI_HOME/server.markhome.giai.giaiycf/bin-v2_13
 ./ManufactureBusModel11.bash $args
 ./ManufactureDbTest11.bash $args
 ./ManufactureGiKb11.bash $args

@@ -1,5 +1,5 @@
 #!/bin/bash
-# server.markhome.giai.giaiycf - Guided Intelligence Architecture Implementation v1.1 Yorkton Code Fractal 2.13.42 - YCF
+# server.markhome.giai/share/bin-v2_13 - Guided Intelligence Architecture Implementation v1.1 bin-v2_13 scripts
 #
 #	Copyright (c) 2016-2027 Mark Stephen Sobkow (mark.sobkow@gmail.com)
 #
@@ -54,12 +54,13 @@
 rawBuildString="$1"
 toolsetNames=$2 $3 $4 $5 $6 $7 $8 $9
 export SaveDir=`pwd`
-. $GIAI_HOME/server.markhome.giai.giaiycf/bin-v2_13/initbuild
+. $GIAI_HOME/share/bin-v2_13/initbuild
 if [ "${rawBuildString}" != "" ]; then
-	buildString="${rawBuildString}-${BUILD_STAMP}"
+	buildString="${rawBuildString}"
 else
 	buildString="${BUILD_STAMP}"
 fi
-cd $GIAI_HOME/server.markhome.giai.giaiycf/bin-v2_13
+cd $GIAI_HOME/share/bin-v2_13
+#cd $GIAI_HOME/server.markhome.giai.giaiycf/bin-v2_13
 ./CFManufactureCode213Java.bash ${buildString} server-markhome-giai-BusModel-1-1-BusModel server-markhome-giai-3-1-giai-layered+giai ${toolsetNames}
 cd $SaveDir

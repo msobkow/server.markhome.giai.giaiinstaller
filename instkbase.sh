@@ -13,8 +13,8 @@ export INSTDIR=`pwd`
 . $INSTDIR/initenv.sh
 cd /opt/giai/share
 # Install the new knowledge base
-tar xfvz $INSTDIR/server.markhome.giai.giaikb-${SNAPSHOT_VERSION}.tar.gz
+tar xfvz $INSTDIR/server.markhome.giai.giaikb-1.1.${SNAPSHOT_VERSION}.tar.gz
 if [ -L /opt/giai/share/server.markhome.giai.giaikb ]; then
 	rm /opt/giai/share/server.markhome.giai.giaikb
 fi
-ln -s /opt/giai/share/server.markhome.giai.giaikb-${SNAPSHOT_VERSION} /opt/giai/share/server.markhome.giai.giaikb
+ln -s /opt/giai/share/server.markhome.giai.giaikb-1.1.${SNAPSHOT_VERSION} /opt/giai/share/server.markhome.giai.giaikb
