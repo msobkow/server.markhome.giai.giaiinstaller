@@ -59,11 +59,11 @@ License or Commercial License applicable to the source code files in question.
 Samples of the Commercial License permission grants are available at the following URL.  You should also have received samples of the commercial licenses with
 this module of application code or configuration and driver data.
 
-	https://msobkow.github.io/mark-stephen-sobkows-licenses/
-	https://github.com/msobkow/server.markhome.giai.giaiinstaller/blob/main/sample-giai-v1_1-ethical-development-license.txt
-	https://github.com/msobkow/server.markhome.giai.giaiinstaller/blob/main/sample-giai-v1_1-ethical-deployment-license.txt
-	https://github.com/msobkow/server.markhome.giai.giaiinstaller/blob/main/sample-giai-v1_1-ethical-distribution-license.txt
-	https://github.com/msobkow/server.markhome.giai.giaiinstaller/blob/main/sample-giai-v1_1-transferrable-ethical-license.txt
+	https://msobkow.github.io/mark-stephen-sobkows-commercial-licenses/
+	https://github.com/msobkow/server.markhome.giai/blob/main/sample-giai-v1_1-ethical-development-license.txt
+	https://github.com/msobkow/server.markhome.giai/blob/main/sample-giai-v1_1-ethical-deployment-license.txt
+	https://github.com/msobkow/server.markhome.giai/blob/main/sample-giai-v1_1-ethical-distribution-license.txt
+	https://github.com/msobkow/server.markhome.giai/blob/main/sample-giai-v1_1-transferrable-ethical-license.txt
 
 but do not actually grant any permissions to your organization as they have not yet been negotiated for, paid for, or delivered to your organization; they are
 only examples of what permissions the Commercial Licenses grant.
