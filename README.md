@@ -17,6 +17,9 @@ extracts as the default Yorkton Code Fractal 2.13.42 tool chain.
 You should now be able to source your .profile in your home directory and be able to do "ManufactureBusModel11Java.bash 42-alpha20-202611290000" and have a copy of source code identical
 to that of the alpha20 source tag for the https//github.com/msobkow/server.markhome.giai/ project source tree in your home directory in a few seconds.
 
+As of 2026-11-29 00:00 CST, there are 10,716,689 lines of source code in 22,414 files between hand-written (usually *cust* modules) and
+fractally-defined modules (see file:202611292125-server.markhome.giai-v1_1-codecount-all.txt), but omitting the source trees of the third-party external packages.
+
 
 
 OTHER SOURCE PROJECTS OF NOTE
