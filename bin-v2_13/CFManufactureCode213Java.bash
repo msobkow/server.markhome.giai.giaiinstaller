@@ -66,5 +66,5 @@ else
 fi
 cd $GIAI_HOME/share/bin-v2_13
 #cd $GIAI_HOME/server.markhome.giai.giaiycf/bin-v2_13
-"$JAVA" $JAVA_LOG4J -ea -Xms1023M $ruleargs -jar ./org.msscf.msscf.v2_13.CFCli-2.13.42-alpha20-202611290000-spring-boot.jar $cmdargs
+"$JAVA" $JAVA_LOG4J -ea -Xms1023M $ruleargs -jar ./org.msscf.msscf.v2_13.CFCli-2.13.42-alpha21-202612030000-spring-boot.jar $cmdargs
 cd $SaveDir
