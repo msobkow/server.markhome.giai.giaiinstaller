@@ -35,7 +35,17 @@ LICENSE INFORMATION
 The GiAI 1.1.42 installer, enclosed Yorkton Code Fractal 2.13.42 executable, enclosed models, and enclosed knowledge base are Licensed under the GNU General Public License,
 Version 3.0 or later with classpath exception, or under a Commercial License purchased from Mark Stephen Sobkow by contacting him at mark.sobkow@gmail.com and negotiating
 terms to cover your legal requirements for your product and tool development plans, arrange payment using Canadian legal currency transfer facilities, and receive your
-customized Commercial License granting permission to extend and enhance the GNU GPL 3.0 or later licensed code base that comprises giai-core.
+customized Commercial License granting permission to extend and enhance the GNU Library GPL 3.0 or later licensed code base that comprises giai-core and the potential
+Commercial License to extend and enhance the GNU GPL 3.0 or later licensed code that comprises most of the other GiAI source code modules, according to your negotiated term.
+
+GiAI is an "ethical" projects because all of the source code requires that users, developers, integrators, or distributors of any kind rely on from this code base must
+comply with International Human Rights Treaties as signed on to by Canada and interpreted by our Supreme Court of Canada, usually through Canadian Charter of Rights
+cases. The Canadian Charter of Rights isn't a perfect document, but in combination with our Treaty Agreements and Supreme Court interpretations, it provides solid
+guarantees of mutual respect, a healthy environment, the opportunities for personal growth and gain, the right to own property, the right to make political and religious
+choices as you see fit, and to expect to be treated with a modicum of courtesy in public. These rights don't just apply to Canadian Citizens, but to anybody who is
+in Canada that is a Human Being regardless of race, creed, sex, or sexual orientation.
+
+Our Human Rights are a key aspect of what it means to be Canadian.
 
 The enclosed copy of the GiAI 1.1.42 giai-core source code is licensed under the GNU Library General Public License, Version 3.0 or later with classpath exception, or
 under a Commercial License purchased from Mark Stephen Sobkow as described above.
