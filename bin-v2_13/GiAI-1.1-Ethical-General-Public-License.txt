@@ -4,7 +4,7 @@ Copyright (c) 2016-2027 Mark Stephen Sobkow (mail:mark.sobkow@gmail.com)
 
 LICENSE INFORMATION
 
-The GiAI 1.1 Ethical Public License applies to any project source or binary code including driver data
+The GiAI 1.1 Ethical General Public License applies to any project source or binary code including driver data
 in various forms, standard programming language source files, build and packaging configuration scripts,
 binary code in the form of executables, shared libraries, .DLLs, statically linked libraries, executables
 in various forms and for various loaders, and all manner of archiving formats used to package and bundle
@@ -131,5 +131,9 @@ Licenses is distributed on an “AS IS” BASIS, WITHOUT WARRANTIES OF ANY KIND,
 required by International Law and Treaty Agreements with Canada as a Signatory as interpreted by the International
 Criminal Court, the Canadian Constition, the Canadian Charter of Rights, or Canadian Federal Law as interpreted by
 our Supreme Court of Canada.
+
+If you wish to modify this code without publishing your changes, or to integrate or extend the GiAI 1.1 General Public Licensed
+code to support and connect proprietary tools and technologies, please contact Mark Stephen Sobkow at mail:mark.sobkow@gmail.com
+as described above to negotiate terms for a custom commercial license appropriate to your needs.
 
 SPDX-License-Identifier: LicenseRef-GiAI-1.1-Ethical-General-Public-License
